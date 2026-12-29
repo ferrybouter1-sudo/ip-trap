@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accept Cookies</title>
+
+<style>
+body {
+  background: #101827;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+main {
+  max-width: 400px;
+  margin: auto;
+  background: #1e293b;
+  padding: 30px 20px;
+  border-radius: 15px;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 16px 25px;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+#status {
+  margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<main>
+  <h1>Accept Cookies</h1>
+
+  <p>
+    By continuing, you can give your consent
+    to the use of cookies.
+  </p>
+
+  <button onclick="acceptCookies()">
+    I consent to cookies
+  </button>
+
+  <p id="status"></p>
+</main>
+
+<script>
+function acceptCookies() {
+  localStorage.setItem("cookieConsent", "accepted");
+
+  document.getElementById("status").textContent =
+    "You have accepted the cookies.";
+}
+</script>
+
+</body>
+</html>
